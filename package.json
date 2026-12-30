@@ -1,0 +1,10 @@
+{
+  "name": "online-clipboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "在线剪贴板：贴一段文字，生成一个链接分享给别人。",
+  "scripts": {
+    "start": "node index.ts"
+  }
+}
